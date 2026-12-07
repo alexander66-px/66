@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="KRAK'N — Premium personal portfolio"
+    >
+
+    <title>KRAK'N | Portfolio</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: "#D4AF37",
+                        gold2: "#F5D76E",
+                        blacklux: "#050505"
+                    }
+                }
+            }
+        };
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+<!-- GOLD CURSOR GLOW -->
+<div id="cursorGlow"></div>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<header id="navbar">
+
+    <nav class="nav-container">
+
+        <a href="#home" class="logo">
+            KRAK<span>'N</span>
+        </a>
+
+
+        <div class="desktop-nav">
+
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+
+
+        <a href="#contact" class="nav-button">
+            Let's Talk
+        </a>
+
+
+        <button
+            id="menuButton"
+            class="mobile-menu-button"
+            aria-label="Open menu"
+        >
+            ☰
+        </button>
+
+    </nav>
+
+
+    <!-- MOBILE MENU -->
+
+    <div id="mobileMenu" class="mobile-menu">
+
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+
+    </div>
+
+</header>
+
+
+
+<!-- ================= HERO ================= -->
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <p class="eyebrow">
+            DEVELOPER • DESIGNER • CREATOR
+        </p>
+
+
+        <h1>
+
+            I create
+
+            <span>
+                digital
+            </span>
+
+            experiences.
+
+        </h1>
+
+
+        <p class="hero-description">
+
+            Clean code. Elegant interfaces.
+            Ambitious ideas.
+
+            <br>
+
+            Just a saint doing saint things.
+
+        </p>
+
+
+        <div class="hero-buttons">
+
+            <a href="#projects" class="gold-button">
+                View My Work
+            </a>
+
+            <a href="#contact" class="outline-button">
+                Contact Me
+            </a>
+
+        </div>
+
+
+        <!-- STATS -->
+
+        <div class="stats">
+
+            <div>
+                <strong>10+</strong>
+                <small>Projects</small>
+            </div>
+
+            <div>
+                <strong>5+</strong>
+                <small>Skills</small>
+            </div>
+
+            <div>
+                <strong>100%</strong>
+                <small>Passion</small>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about" class="section">
+
+    <div class="section-heading reveal">
+
+        <p>ABOUT ME</p>
+
+        <h2>
+            More than just code.
+        </h2>
+
+    </div>
+
+
+    <div class="about-grid">
+
+        <div class="about-text reveal">
+
+            <p>
+
+                I'm a developer who enjoys turning ideas
+                into polished digital experiences.
+
+            </p>
+
+            <p>
+
+                I work with modern web technologies,
+                responsive design and interactive
+                JavaScript to create websites that
+                feel as good as they look.
+
+            </p>
+
+        </div>
+
+
+        <div class="about-card reveal">
+
+            <div class="about-number">
+                01
+            </div>
+
+            <h3>
+                Vision
+            </h3>
+
+            <p>
+                Build experiences people remember.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= SKILLS ================= -->
+
+<section id="skills" class="section dark-section">
+
+    <div class="section-heading reveal">
+
+        <p>MY SKILLS</p>
+
+        <h2>
+            The tools behind the work.
+        </h2>
+
+    </div>
+
+
+    <div class="skills-grid">
+
+        <div class="skill-card reveal">
+
+            <span>01</span>
+
+            <h3>HTML</h3>
+
+            <p>
+                Semantic and accessible web structure.
+            </p>
+
+        </div>
+
+
+        <div class="skill-card reveal">
+
+            <span>02</span>
+
+            <h3>Tailwind CSS</h3>
+
+            <p>
+                Responsive and modern interface design.
+            </p>
+
+        </div>
+
+
+        <div class="skill-card reveal">
+
+            <span>03</span>
+
+            <h3>JavaScript</h3>
+
+            <p>
+                Interactive and dynamic experiences.
+            </p>
+
+        </div>
+
+
+        <div class="skill-card reveal">
+
+            <span>04</span>
+
+            <h3>PostgreSQL</h3>
+
+            <p>
+                Structured and scalable data systems.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= PROJECTS ================= -->
+
+<section id="projects" class="section">
+
+    <div class="section-heading reveal">
+
+        <p>SELECTED WORK</p>
+
+        <h2>
+            Featured projects.
+        </h2>
+
+    </div>
+
+
+    <div id="projectGrid" class="projects-grid">
+
+        <!-- JavaScript inserts projects here -->
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact" class="section dark-section">
+
+    <div class="contact-container">
+
+        <div class="section-heading center reveal">
+
+            <p>CONTACT</p>
+
+            <h2>
+                Let's build something.
+            </h2>
+
+            <p class="contact-subtitle">
+                Have an idea? Let's turn it into reality.
+            </p>
+
+        </div>
+
+
+        <form id="contactForm" class="contact-form reveal">
+
+            <input
+                id="name"
+                type="text"
+                placeholder="Your name"
+                required
+            >
+
+
+            <input
+                id="email"
+                type="email"
+                placeholder="Your email"
+                required
+            >
+
+
+            <textarea
+                id="message"
+                rows="6"
+                placeholder="Tell me about your project..."
+                required
+            ></textarea>
+
+
+            <button type="submit">
+                Send Message
+            </button>
+
+
+            <p id="formStatus"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div>
+
+        <strong>
+            KRAK<span>'N</span>
+        </strong>
+
+        <p>
+            Just a saint doing saint things.
+        </p>
+
+    </div>
+
+
+    <p>
+        © <span id="year"></span> KRAK'N
+    </p>
+
+</footer>
+
+
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
